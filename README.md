@@ -1,7 +1,10 @@
-# 📦 Bodhi Sovereign Node: `switch`
-> **Vai trò:** Trạm Bẻ Ghi Rẽ Nhánh Tự Động, Điều Tuyến Phôi Lỗi Vào Quarantine & Tái Nhập Dây Chuyền
+# 🔀 BODHI SWITCH v2.0 — TRẠM BẺ GHI ĐIỀU TUYẾN TỰ ĐỘNG (RELEASE ↔ QUARANTINE)
 
-- **Gốc Hiến Chương:** `100048777766367/contract`.
-- **Hạ tầng:** Python 3.14 & Actions Setup v7.
-- **Mẫu số chung container:** `python:3.14-slim`.
-- **Nguyên tắc:** Điều vận cơ học ──► Chống lỗi Poka-Yoke ──► Băng chuyền tự hành.
+> **Hợp đồng:** `bodhi.switch.v2` | **Kỷ nguyên:** `#1` | **Cập nhật:** `2026-12-29 01:01 UTC`
+> **Tuyến chính (`retina`):** **🟢 ROUTE_TO_RELEASE** | **Hàng đợi cách ly:** `0`
+
+| Tín Hiệu Đầu Vào | Trạng Thái Live |
+| :--- | :---: |
+| **Chứng chỉ `verify`** | `🟡 CERTIFIED_WITH_WARNINGS` |
+| **Toàn đàn `atlas` sẵn sàng phát hành** | `🟢 YES (0 fail, 0 ghost)` |
+| **Hàng đợi `quarantine`** | `0 mục` |

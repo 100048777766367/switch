@@ -1,0 +1,17 @@
+{
+  "target_repo": "retina",
+  "primary_route": "🟢 ROUTE_TO_RELEASE",
+  "verify_decision": "🟡 CERTIFIED_WITH_WARNINGS",
+  "warnings_for_rework": [
+    "manifest: BOM 62.5% (missing: ['contract.json', 'synapses/state.json', '.gitignore'])",
+    "review: 4 standard compliance warnings"
+  ],
+  "quarantine_queue_count": 0,
+  "quarantine_queue": [],
+  "fleet_release_ready": true,
+  "contract": "bodhi.switch.v2",
+  "epoch": 1,
+  "timestamp": 1798506069,
+  "updated_utc": "2026-12-29 01:01 UTC",
+  "quantum_cid": "e0d8fdcc06f34b50f70d5dd7793176b3d0069423bc3211d6d0152275b0b3b797ff61298a76ece3a897f0b74c6ce35f3e9a4fc77c972d8dd8a88b6dd0c7b39a5c"
+}
