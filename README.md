@@ -1,6 +1,6 @@
 # 🔀 BODHI SWITCH v2.0 — TRẠM BẺ GHI ĐIỀU TUYẾN TỰ ĐỘNG (RELEASE ↔ QUARANTINE)
 
-> **Hợp đồng:** `bodhi.switch.v2` | **Kỷ nguyên:** `#3` | **Cập nhật:** `2026-12-29 22:17 UTC`
+> **Hợp đồng:** `bodhi.switch.v2` | **Kỷ nguyên:** `#4` | **Cập nhật:** `2026-12-30 06:56 UTC`
 > **Tuyến chính (`retina`):** **🟢 ROUTE_TO_RELEASE** | **Hàng đợi cách ly:** `0`
 
 | Tín Hiệu Đầu Vào | Trạng Thái Live |
