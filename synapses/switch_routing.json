@@ -6,12 +6,20 @@
     "manifest: BOM 62.5% (missing: ['contract.json', 'synapses/state.json', '.gitignore'])",
     "review: 4 standard compliance warnings"
   ],
-  "quarantine_queue_count": 0,
-  "quarantine_queue": [],
-  "fleet_release_ready": true,
+  "quarantine_queue_count": 1,
+  "quarantine_queue": [
+    {
+      "repo": "nexus-lottery",
+      "severity": "WARNING",
+      "reasons": [
+        "Ghost node (>72h silent) detected by Atlas v3.1"
+      ]
+    }
+  ],
+  "fleet_release_ready": false,
   "contract": "bodhi.switch.v2",
-  "epoch": 4,
-  "timestamp": 1798613809,
-  "updated_utc": "2026-12-30 06:56 UTC",
-  "quantum_cid": "5f1a6d2c7913d156261599f97465b461d7a2ec9a49b6c62e60a06c0825793b1ae34a0a063a9da391814d86f610aa8153e51d4ae535743271ff12d5fc078eb537"
+  "epoch": 5,
+  "timestamp": 1798647652,
+  "updated_utc": "2026-12-30 16:20 UTC",
+  "quantum_cid": "c240417131dc5092adf488f5dc279fa0b83fd4f10bf98793ff71e3346977aa5ab85a2b9ce6410ff4756ff05ab75f7138b4fc71b998d5e5fcca450837991cc3c2"
 }
