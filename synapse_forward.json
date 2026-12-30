@@ -1,9 +1,9 @@
 {
     "contract": "bodhi.switch.v2",
     "identity": "100048777766367/switch",
-    "epoch": 5,
-    "timestamp": 1798647652,
+    "epoch": 6,
+    "timestamp": 1798668992,
     "primary_route": "🟢 ROUTE_TO_RELEASE",
     "quarantine_queue_count": 1,
-    "cid": "c240417131dc5092adf488f5dc279fa0b83fd4f10bf98793ff71e3346977aa5ab85a2b9ce6410ff4756ff05ab75f7138b4fc71b998d5e5fcca450837991cc3c2"
+    "cid": "3f7e8b8d07976e37b17aeca0d2ab3cd2f1da50bd794957f0520a2efba7ff609bd0b5f461587f18c11698bfda794fa3a00b4573f3892f2d29461e8a38bc0df36c"
 }
