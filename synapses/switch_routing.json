@@ -6,15 +6,8 @@
     "manifest: BOM 62.5% (missing: ['contract.json', 'synapses/state.json', '.gitignore'])",
     "review: 4 standard compliance warnings"
   ],
-  "quarantine_queue_count": 2,
+  "quarantine_queue_count": 1,
   "quarantine_queue": [
-    {
-      "repo": "ecosystem-explorer",
-      "severity": "CRITICAL",
-      "reasons": [
-        "CI failure detected by Atlas v3.1"
-      ]
-    },
     {
       "repo": "nexus-lottery",
       "severity": "WARNING",
@@ -25,8 +18,8 @@
   ],
   "fleet_release_ready": false,
   "contract": "bodhi.switch.v2",
-  "epoch": 8,
-  "timestamp": 1798734959,
-  "updated_utc": "2026-12-31 16:35 UTC",
-  "quantum_cid": "c3eeee160668f25a74c2388028b79b820baae0827741a29e1f145d15faf4fa7a1d1d0b7c066ebc3d8b6d2934e07bdedd8657f19c9d1a994f3b64a7e63e66fd33"
+  "epoch": 9,
+  "timestamp": 1798766946,
+  "updated_utc": "2027-01-01 01:29 UTC",
+  "quantum_cid": "0b1410feb0ede2795c0e2acaab590155eea0d303f4269c49672eacd96efb74e98ed52341da2119edf0dfbc70ca0608384cbd5ba914eec3b848aae83adc2728b1"
 }
